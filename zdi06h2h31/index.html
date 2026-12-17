@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <link rel="icon" href="data:," />
+    <title>Private</title>
+    <link rel="stylesheet" href="unlock.css" />
+    <script src="payload.js" defer></script>
+    <script src="unlock.js" defer></script>
+  </head>
+  <body>
+    <main class="lock">
+      <form id="unlock" class="card" autocomplete="off">
+        <h1>Private page</h1>
+        <p class="muted">Enter the password to view this page. <span lang="es">Escribe la contraseña para ver esta página.</span></p>
+        <label for="pw">Password · Contraseña</label>
+        <input id="pw" name="pw" type="password" autocomplete="current-password" required autofocus />
+        <button type="submit">Unlock · Abrir</button>
+        <p id="msg" class="msg" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+  </body>
+</html>
